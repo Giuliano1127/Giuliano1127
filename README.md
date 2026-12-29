@@ -1,4 +1,4 @@
-[README (1).md](https://github.com/user-attachments/files/36969347/README.1.md)
+
 # Giuliano Barone
 
 Técnico em Mecatrônica e graduando em Automação Industrial (FATEC Itaquera), com experiência em manutenção elétrica industrial. Foco em automação e robótica.
